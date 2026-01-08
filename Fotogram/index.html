@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon">
+    <title>Fotogram</title>
+</head>
+
+<body aria-controls="dialog" onclick="closeDialog()" onkeydown="setFocusOnDialog()">
+    <header>
+        <nav>
+            <img src="./img/logo.png" alt="the logo of the website: Fotogram">
+        </nav>
+    </header>
+    <main>
+        <h1>Your personal photo album</h1>
+        <figure>
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 0, event)"
+                onclick="openDialog(0, event)" src="./img/alaska.jpg"
+                alt="Lake in alaska with snowy moutains in the background">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 1, event)"
+                onclick="openDialog(1, event)" src="./img/anime.jpg" alt="Japanese city at night drawn in anime style">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 2, event)"
+                onclick="openDialog(2, event)" src="./img/atmosphere.jpg" alt="Clowds">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 3, event)"
+                onclick="openDialog(3, event)" src="./img/bird.jpg" alt="Bird on a branch">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 4, event)"
+                onclick="openDialog(4, event)" src="./img/hurricane.jpg" alt="Picture of hurricane shot from space">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 5, event)"
+                onclick="openDialog(5, event)" src="./img/lake.jpg" alt="A Lake with snowy mountains in the background">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 6, event)"
+                onclick="openDialog(6, event)" src="./img/moorente.jpg" alt="Moor duck on a lake swinging its wings">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 7, event)"
+                onclick="openDialog(7, event)" src="./img/sea.jpg"
+                alt="Men standing on a rock while watching the sea at night">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 8, event)"
+                onclick="openDialog(8, event)" src="./img/snow-bunting.jpg" alt="A snow bunting standing on a rock">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 9, event)"
+                onclick="openDialog(9, event)" src="./img/snow-leopard-cub.jpg" alt="two snow leopard-cubs">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 10, event)"
+                onclick="openDialog(10, event)" src="./img/travel.jpg"
+                alt="A picture shot on the top of snowy mountains">
+            <img role="button" aria-controls="dialog" tabindex="0" onkeyup="enter(event, 11, event)"
+                onclick="openDialog(11, event)" src="./img/winter.jpg" alt="A tree covered in snow">
+        </figure>
+
+        <!--Hier ist der Dialog wo man die Bilder vergrößert sieht-->
+        <dialog id="dialog" aria-labelledby="dialogTitle">
+
+
+        </dialog>
+    </main>
+
+    <footer>
+        <img src="./img/footer-logo.png" alt="">
+        @ 2026 Developer Akademie GmbH
+    </footer>
+    <script src="./script.js"></script>
+</body>
+
+</html>

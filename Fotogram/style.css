@@ -1,0 +1,312 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: rgb(6, 23, 30);
+    margin: 0;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Figtree", sans-serif;
+    min-height: 100vh;
+    gap: 160px;
+}
+
+/* Hier beginnt der Header */
+
+header {
+    background-color: rgb(9, 33, 42, 1);
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav {
+    width: 1440px;
+}
+
+nav img {
+    width: 250px;
+    margin-left: 40px;
+}
+
+/* Hier beginnt der main */
+
+main {
+    max-width: 1440px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+}
+
+h1 {
+    font-size: 50px;
+    font-weight: bolder;
+    margin: 0;
+}
+
+figure {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+figure img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    border-color: rgba(18, 70, 88, 1);
+    border-style: solid;
+    transition: all 0.3s;
+}
+
+figure img:hover {
+    border-color: rgba(107, 193, 225, 1);
+    cursor: pointer;
+    scale: 1.05;
+}
+
+/* Hier beginnt der Dialog */
+
+dialog {
+    width: 680px;
+    background-color: rgb(6, 23, 30);
+    border-radius: 40px;
+    border-style: none;
+    color: white;
+}
+
+dialog section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding-right: 60px;
+    padding-left: 60px;
+    height: 680px;
+}
+
+dialog section:focus-visible {
+    outline: none;
+}
+
+dialog div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+dialog div img {
+    width: 60px;
+    height: 60px;
+    padding: 0;
+}
+
+h2 {
+    font-size: 24px;
+    margin: 0;
+    margin-block: 0;
+}
+
+dialog:focus-visible {
+    outline: none;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.548);
+}
+
+dialog img {
+    height: 378px;
+    object-fit: cover;
+}
+
+dialog div img:hover {
+    cursor: pointer;
+}
+
+dialog nav img:hover {
+    cursor: pointer;
+}
+
+.imgflip {
+    -webkit-transform: scaleX(-1);
+    transform: scaleX(-1);
+}
+
+dialog nav {
+    width: unset;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+dialog nav img {
+    width: 60px;
+    height: 60px;
+    margin: 0;
+}
+
+/* Hier beginnt der footer*/
+
+footer {
+    background-color: rgba(9, 33, 42, 1);
+    height: 128px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 50em / 2em 2em 0 0;
+    gap: 20px;
+    width: 100%;
+    color: rgba(98, 123, 132, 1);
+}
+
+footer img {
+    block-size: 30%;
+}
+
+@media(max-width: 800px) {
+
+    body {
+        gap: 80px;
+    }
+
+    /* Hier beginnt der Header */
+
+    header {
+        height: 80px;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+    }
+
+    nav img {
+        width: 180px;
+        margin: 0;
+    }
+
+    /* Hier beginnt der main */
+
+    main {
+        gap: 40px;
+    }
+
+    h1 {
+        font-size: 40px;
+        text-align: center;
+        margin-left: 40px;
+        margin-right: 40px;
+
+    }
+
+    figure {
+        gap: 10px;
+    }
+
+    figure img {
+        height: 120px;
+        width: 120px;
+        border-radius: 5px;
+        border-width: 2px;
+    }
+
+    /* Hier beginnt der Dialog */
+
+    dialog {
+        width: 500px;
+        border-radius: 20px;
+    }
+
+    dialog section {
+        padding-right: 30px;
+        padding-left: 30px;
+        height: 500px;
+    }
+
+    dialog img {
+        height: 300px;
+    }
+
+    dialog nav img {
+        width: 50px;
+        height: 50px;
+    }
+
+    dialog nav {
+        gap: 30px;
+        font-size: 15px;
+    }
+
+    dialog div img {
+        width: 30px;
+        height: 30px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    /* Hier beginnt der footer*/
+
+    footer {
+        height: 100px;
+        font-size: 12px;
+        gap: 10px;
+    }
+
+    footer img {
+        block-size: 25%;
+    }
+
+}
+
+@media(max-width: 600px) {
+    h1 {
+        font-size: 35px;
+    }
+
+    figure {
+        margin: 20px;
+    }
+
+    /* Hier beginnt der Dialog */
+
+    dialog {
+        width: 300px;
+    }
+
+    dialog section {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    dialog nav img {
+        width: 40px;
+        height: 40px;
+    }
+
+    dialog nav {
+        gap: 30px;
+        font-size: 13px;
+    }
+
+    dialog div img {
+        width: 30px;
+        height: 30px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
